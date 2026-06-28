@@ -9,7 +9,7 @@ Este é um projeto de teste para praticar o fluxo de trabalho com Pull Requests.
 ## Como contribuir
 
 1. Crie uma branch
-2. Faça suas alteraçoes
+2. Faça suas alterações
 3. Abra um Pull Request
 
 ## Licença
